@@ -59,7 +59,7 @@ Key defaults (edit `config.py` to override):
 
 ```bash
 python main.py --mode inference \
-    --lora_path ./output_grpo_cr/final \
+    --lora_path ./output_grpo_tcr/final \
     --prompt "Human: What is RLHF?\n\nAssistant:"
 ```
 
@@ -70,7 +70,7 @@ generation, so inference speed is identical to the original Qwen3-4B.
 
 ## Algorithm overview
 
-### GRPO-CR loss
+### GRPO-TCR loss
 
 ```
 L_total = L_surrogate + L_KL + L_length
